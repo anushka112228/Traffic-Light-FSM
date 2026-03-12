@@ -1,0 +1,34 @@
+RED → GREEN → YELLOW → RED
+
+
+
+      +-------+
+      |  RED  |
+      +-------+
+          |
+          v
+      +-------+
+      | GREEN |
+      +-------+
+          |
+          v
+      +-------+
+      |YELLOW |
+      +-------+
+          |
+          v
+        RED
+
+
+
+        Traffic Light FSM
+
+States:
+S0 = RED
+S1 = GREEN
+S2 = YELLOW
+
+Transitions:
+RED -> GREEN
+GREEN -> YELLOW
+YELLOW -> RED
